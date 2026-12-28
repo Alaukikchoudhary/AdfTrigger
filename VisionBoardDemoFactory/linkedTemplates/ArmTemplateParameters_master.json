@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "VisionBoardDemoFactory"
+		},
+		"LS_BULKOUTPUT_accountKey": {
+			"value": ""
+		},
+		"LS_BULK_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_CSVBULK_accountKey": {
+			"value": ""
+		},
+		"LS_EVENTFILES_accountKey": {
+			"value": ""
+		},
+		"LS_MANUALFILE_PARQUET_accountKey": {
+			"value": ""
+		},
+		"LS_BULKOUTPUT_properties_typeProperties_url": {
+			"value": "https://adlscsvouttrigger.dfs.core.windows.net/"
+		},
+		"LS_BULK_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlscsvouttrigger.dfs.core.windows.net/"
+		},
+		"LS_CSVBULK_properties_typeProperties_url": {
+			"value": "https://adlscsvtrigger.dfs.core.windows.net/"
+		},
+		"LS_EVENTFILES_properties_typeProperties_url": {
+			"value": "https://adlscsvtrigger.dfs.core.windows.net/"
+		},
+		"LS_MANUALFILE_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlscsvouttrigger.dfs.core.windows.net/"
+		},
+		"EVENTTRIGER_MANUALFILES_properties_typeProperties_scope": {
+			"value": "/subscriptions/bbd914fa-9c9c-4f25-ae42-5406471a6ca7/resourceGroups/AlaukikPractice/providers/Microsoft.Storage/storageAccounts/adlscsvtrigger"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
