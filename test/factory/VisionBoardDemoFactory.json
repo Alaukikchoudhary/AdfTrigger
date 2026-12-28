@@ -1,0 +1,16 @@
+{
+	"name": "VisionBoardDemoFactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "adc9a275-eee6-42bb-9bf2-87166434c12f",
+		"tenantId": "2a573b0b-ea64-47d8-a976-5acadd1cba9c"
+	}
+}
